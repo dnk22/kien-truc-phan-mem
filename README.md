@@ -72,6 +72,14 @@ docker compose exec -T -e DEMO_SEED_ENABLED=true product-service pnpm db:seed
 docker compose exec -T -e DEMO_SEED_ENABLED=true inventory-service pnpm db:seed
 ```
 
+Trên macOS, nếu Buildx báo `additional privileges requested` khi chạy lệnh Compose trực tiếp trong đường dẫn có dấu tiếng Việt, dùng `sh start.sh` hoặc chỉ định thư mục project đã chuẩn hóa Unicode NFC. Ví dụ, để build và cập nhật riêng Web:
+
+```sh
+project_dir=$(pwd | iconv -f UTF-8-MAC -t UTF-8)
+docker compose --project-directory "$project_dir" build web
+docker compose --project-directory "$project_dir" up -d --wait web
+```
+
 Nếu có lỗi Unicode/Bake với đường dẫn, di chuyển bản giải nén sang đường dẫn ngắn không dấu, ví dụ `C:\MiniMart` hoặc `~/MiniMart`. Không dừng các dự án khác để giải phóng cổng; dùng cấu hình cổng ở trên.
 
 ## Vận hành và xử lý lỗi

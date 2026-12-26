@@ -120,6 +120,28 @@ body {
   gap: 12px;
   margin-bottom: 24px;
 }
+.report-period-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+}
+.report-period-field {
+  display: flex;
+  flex: 1 1 220px;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 360px;
+  min-width: 0;
+}
+.report-period-field .ant-input {
+  width: 100%;
+}
+.report-period-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
 .loading-state {
   padding: 70px 20px;
   text-align: center;
@@ -210,6 +232,13 @@ body {
   }
   .app-content .ant-card-body {
     padding: 16px;
+  }
+  .report-period-field {
+    flex-basis: 100%;
+    max-width: none;
+  }
+  .report-period-presets {
+    width: 100%;
   }
   .app-footer {
     padding: 16px 12px;

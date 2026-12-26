@@ -35,7 +35,7 @@ export function ReportView({ dashboard = false }: { dashboard?: boolean }) {
         <Alert
           type="info"
           showIcon
-          message="Doanh thu chỉ tính hóa đơn hoàn thành; dữ liệu đồng bộ bất đồng bộ qua RabbitMQ."
+          message="Doanh thu chỉ tính hóa đơn hoàn thành"
         />
         {!valid ? (
           <Alert
