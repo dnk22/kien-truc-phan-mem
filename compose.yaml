@@ -1,7 +1,9 @@
-name: minimart
+name: minimart-submission
 services:
   postgres:
-    image: postgres:17.7-bookworm
+    build:
+      context: .
+      dockerfile: infrastructure/postgres/Dockerfile
     environment:
       POSTGRES_USER: ${POSTGRES_USER:?copy .env.example to .env}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?required}
@@ -12,8 +14,6 @@ services:
       REPORT_DB_PASSWORD: ${REPORT_DB_PASSWORD:?required}
     volumes:
       - postgres_data:/var/lib/postgresql/data
-      - ./infrastructure/postgres/init-databases.sh:/docker-entrypoint-initdb.d/01-databases.sh:ro
-      - ./infrastructure/postgres/healthcheck.sh:/healthcheck.sh:ro
     healthcheck:
       test: [CMD, bash, /healthcheck.sh]
       interval: 10s
