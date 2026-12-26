@@ -28,10 +28,10 @@ Script tạo `.env` từ `.env.example` nếu chưa có, build lần lượt đ�
 
 | Tài khoản | Mật khẩu demo mặc định | Quyền                                          |
 | --------- | ---------------------- | ---------------------------------------------- |
-| admin     | MiniMartDemo!2026      | Quản lý tài khoản                              |
-| manager   | MiniMartDemo!2026      | Quản lý nghiệp vụ, duyệt nhập/kiểm kê, báo cáo |
-| warehouse | MiniMartDemo!2026      | Lập phiếu nhập/kiểm kê, tra cứu kho            |
-| cashier   | MiniMartDemo!2026      | Bán hàng, hóa đơn của mình                     |
+| admin     | 123456      | Quản lý tài khoản                              |
+| manager   | 123456      | Quản lý nghiệp vụ, duyệt nhập/kiểm kê, báo cáo |
+| warehouse | 123456      | Lập phiếu nhập/kiểm kê, tra cứu kho            |
+| cashier   | 123456      | Bán hàng, hóa đơn của mình                     |
 
 Đây là cấu hình demo local. Mật khẩu mẫu được công khai có chủ đích trong `.env.example`; file `.env` thực tế không có trong ZIP. Chỉ truy cập bằng `localhost` với HTTP và `COOKIE_SECURE=false`. Không dùng cấu hình mẫu để public Internet.
 
