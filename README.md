@@ -28,10 +28,10 @@ Script tạo `.env` từ `.env.example` nếu chưa có, build lần lượt đ�
 
 | Tài khoản | Mật khẩu demo mặc định | Quyền                                          |
 | --------- | ---------------------- | ---------------------------------------------- |
-| admin     | 123456      | Quản lý tài khoản                              |
-| manager   | 123456      | Quản lý nghiệp vụ, duyệt nhập/kiểm kê, báo cáo |
-| warehouse | 123456      | Lập phiếu nhập/kiểm kê, tra cứu kho            |
-| cashier   | 123456      | Bán hàng, hóa đơn của mình                     |
+| admin     | 1234567890      | Quản lý tài khoản                              |
+| manager   | 1234567890      | Quản lý nghiệp vụ, duyệt nhập/kiểm kê, báo cáo |
+| warehouse | 1234567890      | Lập phiếu nhập/kiểm kê, tra cứu kho            |
+| cashier   | 1234567890      | Bán hàng, hóa đơn của mình                     |
 
 Đây là cấu hình demo local. Mật khẩu mẫu được công khai có chủ đích trong `.env.example`; file `.env` thực tế không có trong ZIP. Chỉ truy cập bằng `localhost` với HTTP và `COOKIE_SECURE=false`. Không dùng cấu hình mẫu để public Internet.
 
